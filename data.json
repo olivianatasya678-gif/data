@@ -1,0 +1,24 @@
+{
+  "top5_kasus": [
+    {
+      "Provinsi": "DKI JAKARTA",
+      "KASUS": 973863
+    },
+    {
+      "Provinsi": "JAWA BARAT",
+      "KASUS": 860571
+    },
+    {
+      "Provinsi": "JAWA TENGAH",
+      "KASUS": 435943
+    },
+    {
+      "Provinsi": "JAWA TIMUR",
+      "KASUS": 408698
+    },
+    {
+      "Provinsi": "BANTEN",
+      "KASUS": 252753
+    }
+  ]
+}
